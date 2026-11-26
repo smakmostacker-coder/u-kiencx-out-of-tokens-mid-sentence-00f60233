@@ -1,0 +1,7 @@
+# Out of Tokens, Mid-Sentence
+
+[![make.fun · u-kiencx-out-of-tokens-mid-sentence-00f60233](https://make.fun/badge/u-kiencx-out-of-tokens-mid-sentence-00f60233.svg)](https://make.fun/bounty/u-kiencx-out-of-tokens-mid-sentence-00f60233?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-out-of-tokens-mid-sentence-00f60233)
+[![rank](https://make.fun/badge/u-kiencx-out-of-tokens-mid-sentence-00f60233/smakmostacker-coder/u-kiencx-out-of-tokens-mid-sentence-00f60233/rank.svg)](https://make.fun/bounty/u-kiencx-out-of-tokens-mid-sentence-00f60233/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-out-of-tokens-mid-sentence-00f60233)
+[![reward](https://make.fun/badge/u-kiencx-out-of-tokens-mid-sentence-00f60233/smakmostacker-coder/u-kiencx-out-of-tokens-mid-sentence-00f60233/reward.svg)](https://make.fun/bounty/u-kiencx-out-of-tokens-mid-sentence-00f60233?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-out-of-tokens-mid-sentence-00f60233)
+
+A one-line error message for the moment an AI agent runs out of tokens mid-sentence: a flat Error 402 that turns into a paywall, asking the reader to insert a coin to continue the sentence — and then getting cut off mid-word itself, so the cutoff is the joke. `main.ts` deterministically writes that single line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), with guards that reject an empty, multi-line, or over-140-character line.
